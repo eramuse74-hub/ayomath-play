@@ -94850,7 +94850,7 @@ f=k.c
 f.toString
 n.push(k.ajB(f))
 return A.zs(n,j,j)},
-ajB(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=new A.aSW(),h=$.o,g=A.ao(16),f=A.x("AyoMath",j,j,j,j,j,A.a4(j,j,h.e,j,j,j,j,j,j,j,j,16,j,j,B.F,j,j,!0,j,j,j,j,j,j,j,j),j,j),e=$.b===B.a?"Version 1.5.6 \xb7 Free social project \xb7 MIT":"Versi 1.5.6 \xb7 Proyek sosial gratis \xb7 MIT",d=t.p
+ajB(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=new A.aSW(),h=$.o,g=A.ao(16),f=A.x("AyoMath",j,j,j,j,j,A.a4(j,j,h.e,j,j,j,j,j,j,j,j,16,j,j,B.F,j,j,!0,j,j,j,j,j,j,j,j),j,j),e=$.b===B.a?"Version 1.5.7 \xb7 Free social project \xb7 MIT":"Versi 1.5.7 \xb7 Proyek sosial gratis \xb7 MIT",d=t.p
 e=A.b5(A.a([B.aLI,B.bP,A.bK(A.aQ(A.a([f,A.x(e,j,j,j,j,j,A.a4(j,j,$.o.f,j,j,j,j,j,j,j,j,11.5,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),j,j)],d),B.a9,B.u,B.y),1)],d),B.C,B.u,B.y,0)
 f=A.agY($.o.b,1)
 s=$.b===B.a?"Contact the Developer":"Kontak Pengembang"
@@ -95034,7 +95034,7 @@ l.h8(A.ho(null,null,null,null,null,B.L,null,A.x($.b===B.a?"Please write a messag
 s=1
 break}p.aa(new A.aHl(p))
 o=A.mo(2,"Pesan AyoMath",B.aG,!1)
-n=A.mo(2,k+"\n\n---\nAyoMath v1.5.6",B.aG,!1)
+n=A.mo(2,k+"\n\n---\nAyoMath v1.5.7",B.aG,!1)
 s=3
 return A.t(A.Dj(A.xC(null,null,"ayomath.games@gmail.com",null,null,"subject="+o+"&body="+A.bW(n,"+","%20"),null,"mailto",null),B.kG),$async$Fo)
 case 3:m=b
