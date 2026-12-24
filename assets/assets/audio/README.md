@@ -1,20 +1,25 @@
 # Audio assets
 
-## Background music & sound effects — synthesized at runtime
+## Background music
 
-Since v1.1.8 the app **synthesizes its own music and SFX at runtime** — no
-audio files to ship or license:
+- **`sunny_loop.mp3`** — the song for normal play, "A Sunny Sum" (from Eric,
+  2026-12-24). It is not the song as delivered: `tool/audio/make_sunny_loop.py`
+  cuts it to a loop of exactly 24 bars (46.8 s; the quiet ending of the song
+  is left out), carries the notes still ringing at the end over into the
+  start, and adds the first two seconds again at the end so the player in
+  `lib/audio.dart` can hand over without a gap. The source file is kept at
+  `tool/audio/a_sunny_sum.mp3`.
+- If the constants printed by the script change (`LOOP_MS`), update
+  `_songLoopMs` in `lib/audio.dart`.
+- Mode Cepat's faster track and every sound effect are still **synthesized at
+  runtime** (`lib/music_synth.dart`, `lib/sfx_synth.dart`). The synthesized
+  calm track remains as the fallback when the song cannot be played.
 
-- `lib/music_synth.dart` — original chiptune loops (calm + Mode Cepat),
-- `lib/sfx_synth.dart` — correct-answer chime, gentle wrong-answer tone,
-  level-up fanfare, star pop.
+## To rebuild the loop
 
-Both are played by `AudioController` (`lib/audio.dart`) via `BytesSource`, so
-this folder stays empty and everything works offline out of the box.
+    pip install imageio-ffmpeg numpy
+    ffmpeg -i tool/audio/a_sunny_sum.mp3 -ac 2 -ar 44100 -f s16le sunny.raw
+    python tool/audio/make_sunny_loop.py <path to ffmpeg>
 
-### Optional: your own music override
-
-If you ever prefer a recorded track, drop a looping `bg_music.mp3` here and
-switch `AudioController._startMusic` to an `AssetSource`. Keep it original /
-royalty-free (CC0 / public domain / CC-BY with credit) and run
-`flutter pub get` to refresh the asset bundle.
+It also writes `three_loops.mp3` and `seam_check.mp3` (the 8 s before and
+after the loop point) to listen to the join.
